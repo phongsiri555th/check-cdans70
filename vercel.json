@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "destination": "https://script.google.com/macros/s/AKfycbxbkvNRfsvj7BBmL0RSLdpdqRh5JwYDNx4VzP83KpcZPKRb4nxG8VBRel7rbCineoE04A/exec",
+      "permanent": false
+    }
+  ]
+}
